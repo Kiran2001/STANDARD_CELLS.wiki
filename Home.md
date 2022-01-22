@@ -13,5 +13,11 @@
 ![LVS_NOR](https://user-images.githubusercontent.com/59924751/150634527-daec3964-c749-476b-bac6-f4adce86f986.png)
 ![HDRC_NOR](https://user-images.githubusercontent.com/59924751/150634534-1a143ba0-618f-4b60-8ebf-16ec3ea98c8f.png)
 
+# XOR
+![SCH_XOR](https://user-images.githubusercontent.com/59924751/150634572-412f474b-53df-4781-8af9-1fb090957226.png)
+![LVS_XOR](https://user-images.githubusercontent.com/59924751/150634581-1b99c94a-1c2b-4615-9065-238cf9f90663.png)
+![HDRC_XOR](https://user-images.githubusercontent.com/59924751/150634586-8807f9e1-4abd-49de-bd94-50a3af21b2f4.png)
+
+
 
 
