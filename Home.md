@@ -8,6 +8,10 @@
 ![LVS_NAND](https://user-images.githubusercontent.com/59924751/150634479-269343c7-33ac-4419-a5d6-1324387348e7.png)
 ![HDRC_NAND](https://user-images.githubusercontent.com/59924751/150634485-90d8c79c-1079-435c-9544-6eb95049085d.png)
 
+# NOR
+![SCH_NOR](https://user-images.githubusercontent.com/59924751/150634521-733fe395-bf38-4818-b58c-92929d1c6a49.png)
+![LVS_NOR](https://user-images.githubusercontent.com/59924751/150634527-daec3964-c749-476b-bac6-f4adce86f986.png)
+![HDRC_NOR](https://user-images.githubusercontent.com/59924751/150634534-1a143ba0-618f-4b60-8ebf-16ec3ea98c8f.png)
 
 
 
