@@ -18,6 +18,13 @@
 ![LVS_XOR](https://user-images.githubusercontent.com/59924751/150634581-1b99c94a-1c2b-4615-9065-238cf9f90663.png)
 ![HDRC_XOR](https://user-images.githubusercontent.com/59924751/150634586-8807f9e1-4abd-49de-bd94-50a3af21b2f4.png)
 
+# DLATCH
+![SCH_DLATCH](https://user-images.githubusercontent.com/59924751/150634624-db2e52d9-79ef-4f5f-9902-c628b9d4585b.png)
+![LVS_DLATCH](https://user-images.githubusercontent.com/59924751/150634631-881cc568-d764-44eb-a41b-bb42b83df06a.png)
+![HDRC_DLATCH](https://user-images.githubusercontent.com/59924751/150634638-ef9fec92-c6aa-41ff-aaa8-628f28d632ec.png)
+
+
+
 
 
 
